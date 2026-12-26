@@ -68,13 +68,6 @@ streamlit run app.py
 
 ---
 
-## 👥 Team Members
-
-| Student ID | Name |
-|---|---|
-| KIC-HNDCSAI-261F-05 | Chethani |
-| KIC-HNDCSAI-261F-07 | Isurika |
-| KIC-HNDCSAI-261F-29 | Abhimani |
 
 ---
 
